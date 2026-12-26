@@ -1,10 +1,16 @@
 # Adder Simulator
 
-A Python program that simulates a half adder using logic gates.
+Python programs that simulate adder circuits using logic gates.
 
-- Sum = A XOR B
-- Carry = A AND B
+## Files
+- `half adder.py`: adds 2 bits and gives sum and carry
+- `full adder.py`: adds 3 bits (a, b, and c) and gives sum and carry
 
-It prints the truth table for all 4 input combinations.
+Each program prints the full truth table.
 
-Next: full adder, then the same circuits in Verilog.
+## What I used
+- Python
+- Truth tables and K-maps
+- Logic gates: AND, OR, NOT, XOR
+
+Next: the same circuits in Verilog.
