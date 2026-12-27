@@ -7,4 +7,4 @@ for a in [0,1]:
     for b in [0,1]:
         for c in [0,1]:
             s,carry=full_adder(a,b,c)
-            print(a, b, c, "|", c, s, sep = "\t")
+            print(a, b, c, "|", carry, s, sep = "\t")
